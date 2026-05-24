@@ -72,7 +72,6 @@ public class PaymentController {
                         request.getTransactionCode(),
                         request.getAmount()
                 );
-
         return new ResponseEntity<>(
                 new ApiDataResponse<>(
                         true,
